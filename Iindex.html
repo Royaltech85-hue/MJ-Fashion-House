@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MJ' Fashion House | Gambia</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #ffffff;
+        color: #333;
+        scroll-behavior: smooth;
+      }
+
+      header {
+        height: 90vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+        padding: 20px;
+      }
+
+      header h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 55px;
+      }
+
+      header p {
+        margin-top: 20px;
+        font-size: 20px;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 14px 30px;
+        background: #d4af37;
+        color: white;
+        text-decoration: none;
+        border-radius: 30px;
+        transition: 0.3s;
+      }
+
+      .btn:hover {
+        background: #b9972b;
+      }
+
+      section {
+        padding: 80px 10%;
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 50px;
+        font-size: 36px;
+        font-family: "Playfair Display", serif;
+      }
+
+      .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-10px);
+      }
+
+      .card img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+      }
+
+      .card-content {
+        padding: 20px;
+      }
+
+      .price {
+        color: #d4af37;
+        font-weight: bold;
+        margin: 10px 0;
+        font-size: 18px;
+      }
+
+      .booking-form {
+        max-width: 600px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .booking-form input,
+      .booking-form select,
+      .booking-form textarea {
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+      }
+
+      .booking-form button {
+        padding: 15px;
+        background: black;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      .payment-box {
+        background: #f4f4f4;
+        padding: 30px;
+        border-radius: 10px;
+        text-align: center;
+        margin-top: 40px;
+      }
+
+      footer {
+        background: #111;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .whatsapp-float {
+        position: fixed;
+        width: 60px;
+        height: 60px;
+        bottom: 25px;
+        right: 25px;
+        background: #25d366;
+        color: white;
+        border-radius: 50%;
+        text-align: center;
+        font-size: 30px;
+        line-height: 60px;
+        box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+        z-index: 100;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div>
+        <h1>MJ' Fashion House</h1>
+        <p>Luxury Fashion • Custom Designs • Elegant Style</p>
+        <a href="#booking" class="btn">Book Appointment</a>
+      </div>
+    </header>
+
+    <section>
+      <h2 class="section-title">Our Collection</h2>
+      <div class="products">
+        <div class="card">
+          <img src="mlfh1.jpg" alt="" />
+          <div class="card-content">
+            <h3>Luxury Evening Dress</h3>
+            <p class="price">D2,500</p>
+            <p>Elegant handcrafted design for special occasions.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="mjfh8 (2).jpg" alt="" />
+          <div class="card-content">
+            <h3>Luxury Evening Dress</h3>
+            <p class="price">D3,500</p>
+            <p>Elegant handcrafted design for special occasions</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="mjfh6.jpg" alt="" />
+          <div class="card-content">
+            <h3>Custom Tailored Outfit</h3>
+            <p class="price">D2,000</p>
+            <p>Perfect fit tailored to your unique style.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="mjfh3.jpg" alt="" />
+          <div class="card-content">
+            <h3>Bridal Consultation</h3>
+            <p class="price">D5,000</p>
+            <p>Exclusive bridal styling & design service.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="mjfh10.jpg" alt="" />
+          <div class="card-content">
+            <p class="price">D5,500</p>
+            <p>Exclusive Bridal styling & design service</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="mjf1.jpg" alt="" />
+          <div class="card-content">
+            <p class="price">D1,300</p>
+            <p>Elegant handcrafted design for special occasions</p>
+          </div>
+        </div>
+        <div class="card-content">
+          <img src="mjf2.jpg" alt="" />
+          <h3>Bridal Consultation</h3>
+          <p class="price">D1,300</p>
+          <p>Exclusive bridal styling & design service.</p>
+        </div>
+      </div>
+      <div class="card-content">
+        <img src="mjf3.jpg" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D1,300</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="mjf4.jpg" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D1,300</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="mjf5.jpg" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D1,300</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="mjf6.jpg" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D1,300</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="mjf7.jpg" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D1,300</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="mjf8.jpg" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D1,300</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="mjf9.jpg" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D1,300</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="mjf10.jpg" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <img src="m" alt="" />
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+      <div class="card-content">
+        <h3>Bridal Consultation</h3>
+        <p class="price">D5,000</p>
+        <p>Exclusive bridal styling & design service.</p>
+      </div>
+    </section>
+
+    <section id="booking">
+      <h2 class="section-title">Book an Appointment</h2>
+
+      <form class="booking-form" onsubmit="showMessage(event)">
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email Address" required />
+        <input type="tel" placeholder="Phone Number" required />
+
+        <select required>
+          <option value="">Select Service</option>
+          <option>Personal Styling - D1,500</option>
+          <option>Dress Fitting - D1,000</option>
+          <option>Custom Design Consultation - D3,000</option>
+        </select>
+
+        <input type="date" required />
+        <input type="time" required />
+
+        <textarea rows="4" placeholder="Additional Details"></textarea>
+
+        <button type="submit">Submit Booking</button>
+      </form>
+      <div class="payment-box">
+        <h3>Mobile Money Payment</h3>
+        <p>After booking, send payment to:</p>
+        <p><strong>Africell Money:</strong> +220 7--------</p>
+        <p><strong>Q Money:</strong> +220 5--------</p>
+        <p>Please send payment screenshot via WhatsApp for confirmation.</p>
+        <h2>& also contact us</h2>
+        <p><strong>Email:</strong> mj3696333@gmail.com</p>
+        <p><strong>WhatsApp:</strong> +220 3696333</p>
+      </div>
+      <div class="social" style="text-align: center; margin-top: 30px">
+        <h3>Follow Us</h3>
+        <p>
+          <a
+            href="https://www.instagram.com/conra_d489?igsh=endrbmszODRvcnFx&utm_source=qr"
+            >Instagram</a
+          >
+          | <a href="#">Facebook</a> |
+          <a href="http://www.tiktok.com/@melvinjnr01">TikTok</a>
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Visit Us</h2>
+      <p style="text-align: center">
+        📍 Your Store Address, Banjul, The Gambia
+      </p>
+    </section>
+
+    <footer>
+      <p>© 2026 MJ' Fashion House | The Gambia 🇬🇲</p>
+      <p>CO-Founderof MJ Fashion House Musa Jobarteh</p>
+    </footer>
+
+    <a
+      href="https://wa.me/2207XXXXXXX?text=Hello%20MJ'%20Fashion%20House,%20I%20would%20like%20to%20book%20an%20appointment."
+      class="whatsapp-float"
+      target="_blank"
+      >💬</a
+    >
+
+    <script>
+      function showMessage(event) {
+        event.preventDefault();
+        alert(
+          "Thank you! Your booking request has been received. Please complete payment via Mobile Money and send confirmation on WhatsApp.",
+        );
+      }
+    </script>
+  </body>
+</html>
